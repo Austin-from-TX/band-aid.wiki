@@ -1,0 +1,1 @@
+Welcome to the band-aid wiki!  The band-aid app is a unique take on the popular BandCamp web app.  With band-aid users will be able to login and share audio files that will be available for live streaming by other users.  
